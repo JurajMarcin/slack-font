@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "Slack Monospace Font",
+    "version": "1.0.1",
+    "description": "Use system monospace font in Slack",
+    "content_scripts": [
+        {
+            "matches": [
+                "https://app.slack.com/*"
+            ],
+            "css": [
+                "slack-font.css"
+            ]
+        }
+    ],
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "slack-font@jirik.dev"
+        }
+    }
+}
